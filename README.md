@@ -109,14 +109,6 @@ For the best experience, use a **4K HDMI dummy plug** (~$15-30):
 - Apple Silicon or Intel Mac
 - For advanced features: displayplacer (`brew install displayplacer`)
 
-## 🤝 Support Development
-
-If you find this tool useful, consider supporting development:
-
-**[Pay What You Want on Gumroad](https://nobrainertech.gumroad.com/l/nobrainer-res)**
-
-Your support helps maintain and improve the app!
-
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) file
